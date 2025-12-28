@@ -1,0 +1,30 @@
+CompileFlags:
+  Add: [
+    --target=riscv32-unknown-elf,
+    -march=rv32imac,
+    -mabi=ilp32,
+
+    -std=c11,
+    -ffreestanding,
+    -fno-builtin,
+    -nostdlib,
+    -fno-stack-protector,
+    -fno-pic,
+    -fno-pie,
+
+    -Wall,
+    -Wextra,
+
+    -Wno-unused-parameter,
+    -Wno-unused-function,
+    -Wno-sign-compare,
+    -Wno-missing-field-initializers,
+    -Wno-offsetof,
+    -Wno-pointer-sign
+  ]
+
+Diagnostics:
+  Suppress:
+    - unused-includes
+    - unknown-warning-option
+
